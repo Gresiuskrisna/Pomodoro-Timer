@@ -1,6 +1,8 @@
+###By Samuel
+
 # Pomodoro Timer
 
-Aplikasi pomodoro yang bersih dan ringan. Satu file HTML, tanpa internet, dan semua data tersimpan di HP kamu sendiri.
+Aplikasi pomodoro yang ringan, clean look, ngebantu buat belajar biar lebih tertata manajemen waktunya.
 
 Putar jam untuk atur menit, tekan **Mulai**, lalu fokus.
 
@@ -54,13 +56,11 @@ Cek di **Setelan → Saat aplikasi ditutup → Coba alarm 10 detik**, lalu langs
 
 Di Xiaomi, Oppo, dan Vivo, matikan penghemat baterai untuk aplikasi ini supaya alarm tidak telat.
 
-## Jalankan di browser
-
-Buka `pomodoro.html` di browser. Tidak perlu server atau instalasi apa pun.
 
 ## Teknologi
 
-HTML, CSS, dan JavaScript murni. Tidak memakai framework dan tidak memuat apa pun dari internet. Versi Android dibungkus dengan [Capacitor](https://capacitorjs.com).
+HTML, CSS, dan JavaScript murni. Tidak memakai framework dan tidak memuat apa pun dari internet.
+
 
 ## Privasi
 
